@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BFP Data Entry</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="logo">
+        <img src="BFP_Logo.jpg" alt="BFP Logo" />
+      </div>
+
+      <nav>
+        <a href="Dashboard.html" class="nav-item">
+          <span class="icon">⬛</span>
+          <span class="label">Dashboard</span>
+        </a>
+
+        <a href="SSL.html" class="nav-item">
+          <span class="icon">📢</span>
+          <span class="label">SSL</span>
+        </a>
+
+        <a href="Profile.html" class="nav-item active">
+          <span class="icon">👤</span>
+          <span class="label">Profile</span>
+        </a>
+
+      </nav>
+
+      <div class="logout"> <a href="Login.html">↩</a>
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-wrapper">
+
+      <header class="top-bar-header"></header>
+
+      <main>
+        <h2 class="page-title">Data Entry</h2>
+
+        <p class="no-user-message">No user found. <a href="#" class="create-link">Create new personnel</a></p>
+
+        <!-- Search Bar -->
+        <div class="search-bar">
+          <input type="text" placeholder="Account No." />
+          <input type="text" placeholder="Last Name" />
+          <input type="text" placeholder="First name" />
+          <input type="text" placeholder="Middle name" />
+          <button title="Search" aria-label="Search">🔍</button>
+          <button class="add-btn" title="Add New Personnel" aria-label="Add New Personnel">+</button>
+        </div>
+
+        <!-- Important Details -->
+        <div class="form-section">
+          <h3>Important Details</h3>
+
+          <div class="important-details-container">
+
+            <div class="important-info">
+
+              <div class="input-row">
+                <input type="text" placeholder="Unit Code" />
+                <input type="text" placeholder="Unit Address" />
+              </div>
+              <div class="input-row">
+                <select aria-label="Operation">
+                  <option value="">Operation</option>
+                  <option value="op1">Admin</option>
+                  <option value="op2">Operator</option>
+                </select>
+                <input type="text" placeholder="Item Number" />
+                <select aria-label="Rank">
+                  <option value="">Rank</option>
+                  <option value="csupt">CSUPT</option>
+                  <option value="ssupt">SSUPT</option>
+                  <option value="supt">SUPT</option>
+                  <option value="cinsp">CINSP</option>
+                  <option value="sinsp">SINSP</option>
+                  <option value="insp">INSP</option>
+                  <option value="sf04">SF04</option>
+                  <option value="sf03">SF03</option>
+                  <option value="sf02">SF02</option>
+                  <option value="sf01">SF01</option>
+                  <option value="f03">F03</option>
+                  <option value="f02">F02</option>
+                  <option value="f01">F01</option>
+                </select>
+                <div class="status-group">
+  <label for="status">Status</label>
+  
+  <select id="status" name="status">
+    <option value="">Select status</option>
+    <option value="active">Active</option>
+    <option value="inactive">Inactive</option>
+  </select>
+
+  <div class="status-options">
+    <label><input type="radio" id="serving" name="state"> Serving</label>
+    <label><input type="radio" id="retired" name="state"> Retired</label>
+    <label><input type="radio" id="deceased" name="state"> Deceased</label>
+    <label><input type="radio" id="discharged" name="state"> Discharged</label>
+  </div>
+</div>
+              </div>
+              
+              <div class="input-row">
+                <select aria-label="Latest Mandatory Training">
+                  <option value="">Latest Mandatory Training</option>
+                  <option value="training1">FBRC</option>
+                  <option value="training2">FAIIC</option>
+                  <option value="training3">FJLC</option>
+                  <option value="training4">FSLC</option>
+                  <option value="training5">FPSC</option>
+                  <option value="training6">FOCC</option>
+                  <option value="training7">FOOC</option>
+                  <option value="training8">FOBC</option> 
+                  <option value="training9">FOAC</option>
+                  <option value="training10">PSOSEC</option>
+                </select>
+                <input type="text" placeholder="DOLP" />
+                <input type="text" placeholder="DEGS" />
+                <input type="text" placeholder="DEFS" />
+                <input type="text" placeholder="DCO" />
+              </div>
+              <div class="input-row">
+                <input type="text" placeholder="Date of Birth" />
+                <input type="text" placeholder="Permanent Address" />
+              </div>
+              <div class="input-row">
+                <input type="text" placeholder="Contact #" />
+                <input type="email" placeholder="Email Address" />
+              </div>
+
+            </div> <!-- .important-info -->
+
+            <div class="photo-upload-container">
+              <label class="photo-upload" for="photo-upload-input" tabindex="0">
+                <div class="photo-upload-icon">🖼️</div>
+                <div class="photo-upload-text">Upload photo</div>
+                <input id="photo-upload-input" type="file" accept="image/*" />
+              </label>
+            </div>
+
+          </div> <!-- .important-details-container -->
+        </div>
+
+        <!-- Additional Info -->
+        <div class="form-section">
+          <h3>Additional Info</h3>
+          <div class="input-row">
+            <select aria-label="Civil Status">
+              <option value="">Civil Status</option>
+              <option value="single">Single</option>
+              <option value="married">Married</option>
+              <option value="divorced">Divorced</option>
+              <option value="widowed">Widowed</option>
+            </select>
+            <select aria-label="Gender">
+              <option value="">Gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+            <select aria-label="Religion">
+              <option value="">Religion</option>
+              <option value="christianity">Christianity</option>
+              <option value="islam">Islam</option>
+              <option value="buddhism">Buddhism</option>
+              <option value="others">Others</option>
+            </select>
+            <input type="text" placeholder="Tertiary Course" />
+          </div>
+          <div class="input-row">
+            <input type="text" placeholder="School Attended" />
+            <input type="text" placeholder="Eligibility" />
+          </div>
+          <div class="input-row">
+            <input type="text" placeholder="TIN Number" class="short-input" />
+            <input type="text" placeholder="Pagibig #" class="short-input" />
+            <input type="text" placeholder="Philhealth Number" class="short-input" />
+            <input type="text" placeholder="BP Number" class="short-input" />
+          </div>
+          <div class="input-row">
+            <textarea placeholder="Remarks"></textarea>
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button class="btn cancel" type="button">Cancel</button>
+          <button class="btn save" type="submit">Save Changes</button>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+
+
+  <script>
+const status = document.getElementById("status");
+
+const serving = document.getElementById("serving");
+const others = [
+  document.getElementById("retired"),
+  document.getElementById("deceased"),
+  document.getElementById("resigned")
+];
+
+status.addEventListener("change", () => {
+  if (status.value === "active") {
+    serving.disabled = false;
+    serving.checked = true;
+
+    others.forEach(r => {
+      r.disabled = true;
+      r.checked = false;
+    });
+  } 
+  else if (status.value === "inactive") {
+    serving.disabled = true;
+    serving.checked = false;
+
+    others.forEach(r => {
+      r.disabled = false;
+    });
+  }
+});
+</script>
+
+</body>
+
+</html>
