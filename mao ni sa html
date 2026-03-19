@@ -421,7 +421,7 @@ const serving = document.getElementById("serving");
 const others = [
   document.getElementById("retired"),
   document.getElementById("deceased"),
-  document.getElementById("resigned")
+  document.getElementById("discharged")
 ];
 
 function updateStatusUI() {
